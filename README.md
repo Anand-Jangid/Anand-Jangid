@@ -49,4 +49,4 @@ A microservices-based e-commerce backend built using Java and Spring Boot.
 ### 🤝 Let's Connect
 
 - GitHub: [@Anand-Jangid](https://github.com/Anand-Jangid)
-- LinkedIn: [Add LinkedIn URL]
+- LinkedIn: [https://www.linkedin.com/in/anand-jangid/]
